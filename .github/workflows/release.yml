@@ -1,0 +1,57 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-daemon:
+    name: Build & release rm-bridge-daemon (aarch64-musl)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git fetch --depth 1 origin "${{ github.sha }}"
+          git checkout FETCH_HEAD
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-unknown-linux-musl
+          components: clippy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: device
+
+      - name: Verify Rust tests & clippy
+        run: |
+          cargo test --manifest-path device/Cargo.toml --locked
+          cargo clippy --manifest-path device/Cargo.toml --all-targets -- -D warnings
+
+      - name: Build static aarch64-musl binary
+        working-directory: device
+        env:
+          CARGO_TARGET_AARCH64_UNKNOWN_LINUX_MUSL_LINKER: rust-lld
+        run: |
+          cargo build --release --locked -p rm-bridge-daemon --target aarch64-unknown-linux-musl
+          cp target/aarch64-unknown-linux-musl/release/rm-bridge-daemon ../rm-bridge-daemon-aarch64-unknown-linux-musl
+          cd ..
+          sha256sum rm-bridge-daemon-aarch64-unknown-linux-musl > SHA256SUMS
+          file rm-bridge-daemon-aarch64-unknown-linux-musl
+          ls -lh rm-bridge-daemon-aarch64-unknown-linux-musl SHA256SUMS
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            rm-bridge-daemon-aarch64-unknown-linux-musl
+            SHA256SUMS

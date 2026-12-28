@@ -1,0 +1,31 @@
+# Rust
+device/target/
+device/core/fuzz/target/
+device/core/fuzz/corpus/
+device/core/fuzz/artifacts/
+
+# Python / uv
+host/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Docs build output
+site/
+
+# Local dev tools & experiments
+dev/
+
+# Local calibration / runtime artifacts
+*.rm
+*.svg
+*.png
+!fixtures/snapshots/*.png
+.DS_Store

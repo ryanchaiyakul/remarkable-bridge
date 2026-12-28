@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "file": "bottom_blank_pen1.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "bottom_eraser_active.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "eraser",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false
+      }
+    },
+    {
+      "file": "bottom_eraser_drawer.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "eraser",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": true
+      },
+      "notes": "Selection eraser / Erase all strokes popover open"
+    },
+    {
+      "file": "bottom_layers_drawer.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "layers",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": true
+      },
+      "notes": "Layers panel open while selection remains highlighted"
+    },
+    {
+      "file": "bottom_pen1_drawer.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": true
+      },
+      "notes": "Fineliner 3-section drawer open (brush, thickness, color)"
+    },
+    {
+      "file": "bottom_pen2_active.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen2",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "bottom_pen2_drawer.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen2",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": true
+      },
+      "notes": "Highlighter drawer open (brush, color, Snap to text; no thickness row)"
+    },
+    {
+      "file": "bottom_selection_active.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "selection",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false
+      }
+    },
+    {
+      "file": "bottom_text_active.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "text",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": true
+      },
+      "notes": "Text (T) tapped: Add text / Wide column popover open while pen2 stays highlighted"
+    },
+    {
+      "file": "bottom_toolbar_collapsed.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": false,
+        "toolbar_dock": "none",
+        "zoomed": false,
+        "active_tool": "unknown",
+        "drawer_open": false
+      },
+      "notes": "Bottom toolbar collapsed: top-right X hidden, bottom-left circle toggle visible"
+    },
+    {
+      "file": "brush_pen1_ballpoint.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "ballpoint",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: ballpoint"
+    },
+    {
+      "file": "brush_pen1_calligraphy.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "calligraphy",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: calligraphy"
+    },
+    {
+      "file": "brush_pen1_fineliner.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "fineliner",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: fineliner"
+    },
+    {
+      "file": "brush_pen1_highlighter.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "highlighter",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: highlighter"
+    },
+    {
+      "file": "brush_pen1_marker.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "marker",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: marker"
+    },
+    {
+      "file": "brush_pen1_mechanical_pencil.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "mechanical_pencil",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: mechanical_pencil"
+    },
+    {
+      "file": "brush_pen1_paintbrush.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "paintbrush",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: paintbrush"
+    },
+    {
+      "file": "brush_pen1_pencil.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "pencil",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: pencil"
+    },
+    {
+      "file": "brush_pen1_shader.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_brush": "shader",
+        "drawer_open": false
+      },
+      "notes": "pen1 brush icon: shader"
+    },
+    {
+      "file": "color_pen1_blue.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "blue",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "color_pen1_cyan.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "cyan",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "color_pen1_gray.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "gray",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "color_pen1_green.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "green",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "color_pen1_magenta.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "magenta",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "color_pen1_red.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "red",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "my_files.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": false,
+        "toolbar_open": false,
+        "toolbar_dock": "none",
+        "zoomed": false,
+        "active_tool": "unknown"
+      }
+    },
+    {
+      "file": "notebook_blank.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "right",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          748,
+          1060
+        ]
+      }
+    },
+    {
+      "file": "notebook_bottom_toolbar.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      },
+      "notes": "Bottom toolbar over written text/ASCII/geometry canvas (grayscale)"
+    },
+    {
+      "file": "notebook_template_grid.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      },
+      "notes": "Grid template with transient 'Page 1 of 1' pill at bottom-center"
+    },
+    {
+      "file": "notebook_template_lined.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          790,
+          1016
+        ]
+      }
+    },
+    {
+      "file": "notebook_toolbar_collapsed.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": false,
+        "toolbar_dock": "none",
+        "zoomed": false,
+        "active_tool": "unknown",
+        "drawer_open": false
+      },
+      "notes": "Right-docked toolbar collapsed (top-right circle toggle visible)"
+    },
+    {
+      "file": "notebook_written.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "right",
+        "zoomed": false,
+        "active_tool": "pen1",
+        "drawer_open": false,
+        "writable_rect": [
+          20,
+          56,
+          748,
+          1060
+        ]
+      }
+    },
+    {
+      "file": "notebook_zoomed.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "right",
+        "zoomed": true,
+        "active_tool": "eraser",
+        "drawer_open": false
+      }
+    },
+    {
+      "file": "notebook_zoomed_bottom.png",
+      "has_color": true,
+      "expected": {
+        "notebook_open": true,
+        "toolbar_open": true,
+        "toolbar_dock": "bottom",
+        "zoomed": true,
+        "active_tool": "pen1",
+        "pen1_color": "black",
+        "pen2_color": "yellow",
+        "drawer_open": false
+      },
+      "notes": "Zoomed 1.7x on grid template with bottom toolbar and right scrollbar"
+    },
+    {
+      "file": "settings.png",
+      "has_color": false,
+      "expected": {
+        "notebook_open": false,
+        "toolbar_open": false,
+        "toolbar_dock": "none",
+        "zoomed": false,
+        "active_tool": "unknown"
+      }
+    }
+  ]
+}

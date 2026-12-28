@@ -1,0 +1,51 @@
+site_name: remarkable-bridge
+site_description: Real-time bridge between a reMarkable Paper Pro and a host computer over a single SSH connection.
+site_url: https://ryanchaiyakul.github.io/remarkable-bridge/
+repo_url: https://github.com/ryanchaiyakul/remarkable-bridge
+repo_name: ryanchaiyakul/remarkable-bridge
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Host Library: host-library.md
+  - Device Daemon: device-daemon.md
+  - State Machines: state-machine.md

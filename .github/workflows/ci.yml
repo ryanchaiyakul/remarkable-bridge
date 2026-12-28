@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust:
+    name: Rust (core + daemon + DST + clippy)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git fetch --depth 1 origin "${{ github.sha }}"
+          git checkout FETCH_HEAD
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: device
+      - name: Run Rust tests (unit, 35 snapshot fixtures, DST)
+        run: cargo test --manifest-path device/Cargo.toml --locked
+      - name: Run clippy
+        run: cargo clippy --manifest-path device/Cargo.toml --all-targets -- -D warnings
+
+  python:
+    name: Python host library & MCP tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git fetch --depth 1 origin "${{ github.sha }}"
+          git checkout FETCH_HEAD
+      - uses: astral-sh/setup-uv@v5
+      - name: Run host pytest suite
+        run: uv run --project host --extra dev --extra mcp pytest host/tests/test_host.py -v

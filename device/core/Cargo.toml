@@ -1,0 +1,10 @@
+[package]
+name = "rm-bridge-core"
+description = "Formally verifiable no_std protocol, FSM, and bounded queue core for remarkable-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true

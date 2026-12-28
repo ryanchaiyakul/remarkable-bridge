@@ -1,0 +1,16 @@
+[package]
+name = "rm-bridge-daemon"
+description = "Tiny ephemeral RAM-only reMarkable Paper Pro Linux I/O shell"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+rm-bridge-core = { path = "../core" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[lints]
+workspace = true
